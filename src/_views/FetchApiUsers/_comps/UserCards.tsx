@@ -4,38 +4,44 @@ import React, { FC, JSX } from 'react'
 
 export type UserCards = {
     name: string;
-    userName: string;
+    username: string;
     email: string;
     website?: string;
     phone?: string
 }
 
 const UserCards: FC<UserCards> = (props): JSX.Element => {
-    const { name, userName, email, website = "", phone = "" } = props;
+    console.log(props);
+    const { name, username, email, website = "", phone = "" } = props;
     return (
         <Card>
-            <Title tag='h2'>
-                {name}
+            <Title tag='h4'>
+                Name : <span className='text-[1rem]'>{name}</span>
             </Title>
-            <Title tag='h3'>
-                {userName}
+
+            <Title tag='h6'>
+                User name : <span>{username}</span>
             </Title>
-            <p>
-                {email}
-            </p>
+
+            <a className='cursor-pointer hover:opacity-50'>
+                Email : <span className='text-[1rem]'>{email}</span>
+            </a>
+
             {/* website  */}
             {
                 website && (
-                    <a className='block' href={website}>{website}</a>
+                    <a className='block cursor-pointer hover:opacity-50' href={website}>Website : <span className='text-[1rem]'>{website}</span>
+
+                    </a>
                 )
             }
             {/* phone  */}
             {
                 phone && (
-                    <a className='block' href={`tel:+${phone}`}>
-                        {
-                            phone
-                        }
+                    <a className='block cursor-pointer hover:opacity-50' href={`tel:+${phone.split(" ")[0]}`}>
+
+                        Phone number :  <span className='text-[1rem]'>{phone.split(" ")[0]}</span>
+
                     </a>
                 )
             }
