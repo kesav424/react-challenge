@@ -1,5 +1,4 @@
 'use client'
-import Title from '@/_components/Title'
 import React from 'react'
 import Input from './_comp/Input'
 import InputFelid from './_comp/InputFelid';
@@ -9,7 +8,9 @@ import { useForm } from 'react-hook-form';
 import { loginForm, LoginSchema } from './helpers/formSchema';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { AnimatePresence, motion } from 'framer-motion'
-import { cn } from '@/_utils/tailwind.utils';
+import Title from '@/src/_components/Title';
+import { cn } from '@/src/_utils/tailwind.utils';
+
 
 function LoginFrom() {
 

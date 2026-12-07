@@ -1,4 +1,5 @@
-import Stopwatch from '@/_views/Stopwatch/Stopwatch'
+
+import Stopwatch from '@/src/_views/Stopwatch/Stopwatch';
 import { Metadata } from 'next';
 
 

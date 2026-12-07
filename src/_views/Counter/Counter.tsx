@@ -1,10 +1,10 @@
 'use client'
 import React from 'react'
 import Card from './_components/Card'
-import Title from '@/_components/Title'
-import Button, { buttonVariants } from '@/_components/Button'
-import { cn } from '@/_utils/tailwind.utils'
+import { cn } from '@/src/_utils/tailwind.utils';
 import { AnimatePresence, motion } from 'framer-motion'
+import Title from '@/src/_components/Title';
+import Button, { buttonVariants } from '@/src/_components/Button';
 
 export const int = 0;
 function Counter() {

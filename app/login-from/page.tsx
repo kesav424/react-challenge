@@ -1,6 +1,6 @@
+import LoginFrom from '@/src/_views/LoginFrom/LoginFrom';
 import { Metadata } from 'next';
-import React from 'react'
-import LoginFrom from '@/_views/LoginFrom/LoginFrom'
+
 
 
 export const metadata: Metadata = {

@@ -1,5 +1,6 @@
-import { tv, VariantProps, cn } from '@/_utils/tailwind.utils';
+
 import React, { ComponentProps } from 'react';
+import { cn, tv, VariantProps } from '../_utils/tailwind.utils';
 
 export const buttonVariants = tv({
     base: [

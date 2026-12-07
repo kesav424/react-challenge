@@ -1,6 +1,7 @@
 
 'use client'
-import { useFetchUsers } from "@/_hooks/fetchUser";
+
+import { useFetchUsers } from "@/src/_hooks/fetchUser";
 import UserCards from "./_comps/UserCards";
 
 

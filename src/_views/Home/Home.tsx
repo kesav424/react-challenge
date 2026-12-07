@@ -2,7 +2,8 @@ import React from 'react'
 import { BASE_URL, navLinks } from '../../_data/link.data'
 import Link from 'next/link'
 import { LinkIcon } from 'lucide-react'
-import { Table, TableBody, TableCaption, TableCell, TableHead, TableHeader, TableRow } from '@/_components/table'
+import { Table, TableBody, TableCaption, TableCell, TableHead, TableHeader, TableRow } from '@/src/_components/table'
+
 
 function Home() {
     return (

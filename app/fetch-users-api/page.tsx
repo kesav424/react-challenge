@@ -1,5 +1,6 @@
-import FetchApiUsers from '@/_views/FetchApiUsers/FetchApiUsers'
-import React from 'react'
+import FetchApiUsers from "@/src/_views/FetchApiUsers/FetchApiUsers"
+
+
 
 const page = () => {
     return (

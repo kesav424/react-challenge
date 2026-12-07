@@ -1,4 +1,4 @@
-import React from 'react'
+
 import Title from './Title'
 import ThemeSwitcher from './ThemeSwitcher'
 import Link from 'next/link'

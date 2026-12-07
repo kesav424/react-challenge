@@ -1,6 +1,6 @@
-import { cn } from "@/_utils/tailwind.utils";
+
 import React from "react";
-import { tv } from "tailwind-variants";
+import { cn, tv } from "tailwind-variants";
 
 interface PageTitle extends React.ComponentPropsWithoutRef<'h1'> {
     tag?: 'h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6';

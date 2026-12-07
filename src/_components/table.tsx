@@ -1,7 +1,7 @@
 "use client"
 
-import { cn } from "@/_utils/tailwind.utils"
 import * as React from "react"
+import { cn } from '@/src/_utils/tailwind.utils';
 
 
 function Table({ className, ...props }: React.ComponentProps<"table">) {

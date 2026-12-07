@@ -1,4 +1,5 @@
-import Counter from '@/_views/Counter/Counter'
+
+import Counter from '@/src/_views/Counter/Counter';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {

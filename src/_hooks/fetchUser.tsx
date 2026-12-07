@@ -1,6 +1,7 @@
 'use client'
 import { useState, useEffect } from 'react';
-import { UserCards } from "@/_views/FetchApiUsers/_comps/UserCards"
+import { UserCards } from '../_views/FetchApiUsers/_comps/UserCards';
+
 
 interface User extends UserCards {
     id: number;

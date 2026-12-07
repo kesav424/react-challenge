@@ -1,7 +1,8 @@
-import Title from "@/_components/Title";
+
 import Todo, { ToDo } from "./Todo";
 import { CircleCheckBig } from "lucide-react";
 import { AnimatePresence } from "framer-motion";
+import Title from "@/src/_components/Title";
 
 
 

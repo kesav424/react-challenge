@@ -1,4 +1,4 @@
-import { cn, tv } from "@/_utils/tailwind.utils";
+import { cn, tv } from "@/src/_utils/tailwind.utils";
 import { ComponentProps } from "react";
 
 

@@ -1,11 +1,12 @@
 "use client"
 
-import Button from '@/_components/Button'
-import Title from '@/_components/Title'
-import { cn } from '@/_utils/tailwind.utils'
+
 import { RefreshCcw } from 'lucide-react'
 import React, { useEffect, useRef, useState } from 'react'
 import DigitText from './_component/DigitText'
+import Title from '@/src/_components/Title'
+import { cn } from '@/src/_utils/tailwind.utils'
+import Button from '@/src/_components/Button'
 
 type TimeProps = {
     hourse: string;
@@ -71,7 +72,7 @@ function Stopwatch() {
     return (
         <section>
             <Title tag='h2' className='text-center'> Simple Timer/Stopwatch</Title>
-            <div className={cn('max-w-sm min-h-[250px] bg-white border border-gray-200 rounded-lg shadow-sm ',
+            <div className={cn('max-w-sm min-h-62.5 bg-white border border-gray-200 rounded-lg shadow-sm ',
                 'dark:bg-gray-800 dark:border-gray-700 ', 'px-4 py-2 mx-auto my-10',
                 'flex flex-col gap-2 justify-around')}>
 
@@ -93,7 +94,7 @@ function Stopwatch() {
                         </span>
 
                         {/* Screen-reader friendly version (updates once per minute) */}
-                        <span className="sr-only opacity-0 pointer-none: order-[0]" >{announceText}</span>
+                        <span className="sr-only opacity-0 pointer-none: order-0" >{announceText}</span>
                     </time>
 
                 </Title>

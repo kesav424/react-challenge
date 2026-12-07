@@ -1,4 +1,4 @@
-import { tailwindMergeConfig } from '@/_configs/tailwindMerge.config';
+import { tailwindMergeConfig } from '@/src/_configs/tailwindMerge.config';
 import { clsx, type ClassValue } from 'clsx';
 import { extendTailwindMerge } from 'tailwind-merge';
 import { createTV, type VariantProps } from 'tailwind-variants';
@@ -14,5 +14,5 @@ export const cn = (...inputs: ClassValue[]) => {
 
 export const tv = createTV({
   twMerge: true,
-  twMergeConfig: tailwindMergeConfig,
+  // twMergeConfig: tailwindMergeConfig,
 });

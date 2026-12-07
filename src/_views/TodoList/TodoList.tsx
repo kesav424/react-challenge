@@ -1,5 +1,4 @@
 'use client'
-import Title from '@/_components/Title'
 import React, { createContext, useCallback, useReducer, useState } from 'react'
 import AddTodoBtn from './_compo/AddTodoBtn'
 import AddTodoForm from './_compo/AddTodoForm'
@@ -7,6 +6,7 @@ import Todos from './_compo/Todos'
 import { todos } from './_data/todos.data'
 import { Action, reducer } from './_reducer/todo.reducer'
 import { AnimatePresence } from 'framer-motion'
+import Title from '@/src/_components/Title'
 
 
 export const TodoContext = createContext<React.Dispatch<Action>>(() => { })

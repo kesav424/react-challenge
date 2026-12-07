@@ -3,7 +3,7 @@ import { ClockIcon, TrashIcon } from "lucide-react";
 import { memo, useContext, useEffect } from "react";
 import { TodoContext } from "../TodoList";
 import { ACTIONS } from "../_reducer/todo.reducer";
-import { cn } from "@/_utils/tailwind.utils";
+import { cn } from '@/src/_utils/tailwind.utils';
 import { motion, useAnimate, usePresence } from "framer-motion"
 
 export interface ToDo {

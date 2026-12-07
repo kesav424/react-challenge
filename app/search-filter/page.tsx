@@ -1,4 +1,5 @@
-import SearchFilter from '@/_views/SearchFilter/SearchFilter'
+
+import SearchFilter from '@/src/_views/SearchFilter/SearchFilter'
 import React from 'react'
 
 function page() {

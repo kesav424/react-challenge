@@ -1,6 +1,6 @@
-import Title from '@/_components/Title';
-import Card from '@/_views/Counter/_components/Card';
 import React, { FC, JSX } from 'react'
+import Card from '../../Counter/_components/Card';
+import Title from '@/src/_components/Title';
 
 export type UserCards = {
     name: string;

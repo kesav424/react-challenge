@@ -27,5 +27,9 @@ export const navLinks: Navlinks[] = [
     , {
         label: "Fetch user data from API and display",
         href: 'fetch-users-api'
+    },
+    {
+        label: "Gsap Flip animation that I practiced",
+        href: 'animation-gsap'
     }
 ]
