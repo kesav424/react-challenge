@@ -1,24 +1,20 @@
 
-'use client'
 
-import { useFetchUsers } from "@/src/_hooks/fetchUser";
-import UserCards from "./_comps/UserCards";
+import Title from "@/src/_components/Title";
+import CientFetchUser from "./_comps/CientFetchUser";
+import FetchedDataServerSide from "./_comps/ServerSideFetch";
+import { Suspense } from "react";
 
 
 const FetchApiUsers = () => {
-    const { users, loading } = useFetchUsers();
-
-    if (loading) return <div>Loading users...</div>;
-
     return (
         <div className="p-4">
-            <h1 className="text-xl font-bold mb-4">User List</h1>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-                {users.map((user) => (
-                    // We use the ID as a key and spread the user object into props
-                    <UserCards key={user.id} {...user} />
-                ))}
-            </div>
+            <Title tag="h2">User List of server side side fetch</Title>
+            <Suspense fallback={<p>loading</p>}>
+                <FetchedDataServerSide />
+            </Suspense>
+            <Title tag="h2" >User List of client side fetch</Title>
+            <CientFetchUser />
         </div>
     );
 };

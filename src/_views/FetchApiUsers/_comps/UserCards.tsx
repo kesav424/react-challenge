@@ -10,7 +10,7 @@ export type UserCards = {
     phone?: string
 }
 
-const UserCards: FC<UserCards> = (props): JSX.Element => {
+const UserCards = (props: UserCards): JSX.Element => {
     console.log(props);
     const { name, username, email, website = "", phone = "" } = props;
     return (
